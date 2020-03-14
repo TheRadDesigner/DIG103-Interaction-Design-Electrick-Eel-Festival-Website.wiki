@@ -22,3 +22,5 @@ Our user base is aged 20-35 and are sophisticated music lovers in the electronic
 ## Styling & branding:
 Our styling aims towards the feelings of electric, electricity-feeling, neon, future, night- time, digital etc. We have a somewhat underground feeling, that is adult and cutting edge. It is not
 ‘mainstream’, ‘cheap’, ‘plastic’. We don’t want the branding that other music festivals have with whistles, glowsticks and gigantic sunglasses. We want a risk with the branding which we hope will reap the greater reward – analogous to grabbing the electric eel from a murky pond with both hands.
+
+[<< Back](https://github.com/TheRadDesigner/DIG103-Interaction-Design-Electrick-Eel-Festival-Website/wiki)
