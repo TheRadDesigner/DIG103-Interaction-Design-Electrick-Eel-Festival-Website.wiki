@@ -1,1 +1,5 @@
-Welcome to the DIG103-Interaction-Design-Electrick-Eel-Festival-Website wiki!
+# DIG103 Interaction Design - Electrick Eel Festival Website
+
+## Background
+* Client Brief
+
