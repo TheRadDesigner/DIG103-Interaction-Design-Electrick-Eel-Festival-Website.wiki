@@ -1,5 +1,5 @@
 # DIG103 Interaction Design - Electrick Eel Festival Website
 
 ## Background
-* Client Brief
+* [Client Brief](https://github.com/TheRadDesigner/DIG103-Interaction-Design-Electrick-Eel-Festival-Website/wiki/Client-Brief)
 
